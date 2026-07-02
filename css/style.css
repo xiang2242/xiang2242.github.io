@@ -123,6 +123,7 @@ ul { list-style: none; }
 /* ===== Hero ===== */
 .hero {
   min-height: 100vh;
+  padding: 110px 0 90px;
   display: flex;
   align-items: center;
   position: relative;
